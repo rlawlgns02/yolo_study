@@ -1,0 +1,60 @@
+
+(YO) C:\dev\Simple_YOLO>start_training.bat
+========================================
+Starting YOLO Training
+========================================
+Using device: cpu
+
+Loading datasets...
+Train dataset size: 6091
+Validation dataset size: 2094
+
+Creating model...
+
+Starting training...
+==================================================
+Epoch 1:   0%|                                                                                                                                         | 0/381 [00:00<?, ?it/s]C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\utils\data\dataloader.py:668: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device 
+pinned memory won't be used.
+  warnings.warn(warn_msg)
+Epoch 1:   0%|                                                                                                                                         | 0/381 [00:17<?, ?it/s]
+Traceback (most recent call last):
+  File "C:\dev\Simple_YOLO\train.py", line 329, in <module>
+    train(args)
+  File "C:\dev\Simple_YOLO\train.py", line 227, in train
+    train_loss, loss_details = train_one_epoch(
+                               ^^^^^^^^^^^^^^^^
+  File "C:\dev\Simple_YOLO\train.py", line 50, in train_one_epoch
+    predictions = model(images)
+                  ^^^^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\dev\Simple_YOLO\model.py", line 104, in forward
+    x = self.fc(x)
+        ^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\container.py", line 250, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\504\miniconda3\envs\YO\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (16x16384 and 50176x4096)
+========================================
+Training Complete!
+========================================
+계속하려면 아무 키나 누르십시오 . . .
